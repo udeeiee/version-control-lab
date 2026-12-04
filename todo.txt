@@ -1,3 +1,3 @@
-Create the feature/documentation branch
+Test a separate todo edit on the hotfix branch
 Explain git fetch versus git pull in workflow.md
 Practice resolving a conflict in todo.txt
