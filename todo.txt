@@ -1,3 +1,3 @@
-Create the feature/documentation branch
+Create the documentation branch from main
 Explain git fetch versus git pull in workflow.md
 Practice resolving a conflict in todo.txt
