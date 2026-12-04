@@ -1,0 +1,3 @@
+Create the feature/documentation branch
+Explain git fetch versus git pull in workflow.md
+Practice resolving a conflict in todo.txt
